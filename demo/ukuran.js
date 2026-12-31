@@ -1,0 +1,1 @@
+window.DEMO_UKURAN = 22175612;
